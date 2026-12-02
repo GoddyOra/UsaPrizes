@@ -1,17 +1,17 @@
 {
   "game": "Millionaire for Life",
-  "drawDate": "2026-11-29",
+  "drawDate": "2026-11-30",
   "numbers": [
-    6,
-    13,
-    14,
-    42,
-    43
+    8,
+    16,
+    46,
+    47,
+    54
   ],
-  "specialBall": 2,
+  "specialBall": 1,
   "specialBallName": "Millionaire Ball",
   "jackpot": null,
   "fixedTopPrize": "$1,000,000 a year for life",
-  "nextDrawDate": "2026-12-01",
-  "lastUpdated": "2026-11-30T21:51:47.231Z"
+  "nextDrawDate": "2026-12-03",
+  "lastUpdated": "2026-12-02T06:25:00.941Z"
 }
