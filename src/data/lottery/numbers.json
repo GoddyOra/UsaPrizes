@@ -1,15 +1,15 @@
 {
   "game": "Numbers",
-  "drawDate": "2026-12-04",
+  "drawDate": "2026-12-05",
   "midday": [
-    4,
-    7,
-    2
-  ],
-  "evening": [
-    5,
-    5,
+    2,
+    2,
     5
   ],
-  "lastUpdated": "2026-12-05T17:38:47.450Z"
+  "evening": [
+    8,
+    6,
+    9
+  ],
+  "lastUpdated": "2026-12-06T17:35:41.382Z"
 }
