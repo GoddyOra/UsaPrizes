@@ -1,16 +1,16 @@
 {
   "game": "Mega Millions",
-  "drawDate": "2026-12-04",
+  "drawDate": "2026-12-08",
   "numbers": [
-    10,
-    17,
-    23,
-    33,
-    49
+    29,
+    32,
+    42,
+    45,
+    57
   ],
-  "specialBall": 13,
+  "specialBall": 15,
   "specialBallName": "Mega Ball",
   "jackpot": null,
-  "nextDrawDate": "2026-12-08",
-  "lastUpdated": "2026-12-05T17:38:47.038Z"
+  "nextDrawDate": "2026-12-11",
+  "lastUpdated": "2026-12-09T23:49:05.146Z"
 }
