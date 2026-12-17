@@ -1,16 +1,16 @@
 {
   "game": "Powerball",
-  "drawDate": "2026-12-14",
+  "drawDate": "2026-12-16",
   "numbers": [
     1,
-    2,
-    49,
-    55,
-    56
+    12,
+    15,
+    28,
+    67
   ],
-  "specialBall": 11,
+  "specialBall": 16,
   "specialBallName": "Powerball",
   "jackpot": null,
   "nextDrawDate": "2026-12-19",
-  "lastUpdated": "2026-12-16T04:01:11.675Z"
+  "lastUpdated": "2026-12-17T15:31:30.765Z"
 }
