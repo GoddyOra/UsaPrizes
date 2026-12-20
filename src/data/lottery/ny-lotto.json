@@ -1,15 +1,15 @@
 {
   "game": "NY Lotto",
-  "drawDate": "2026-12-16",
+  "drawDate": "2026-12-19",
   "numbers": [
-    5,
-    10,
-    20,
-    41,
-    45,
-    48
+    8,
+    9,
+    17,
+    27,
+    35,
+    42
   ],
-  "bonus": 36,
-  "nextDrawDate": "2026-12-19",
-  "lastUpdated": "2026-12-17T15:31:31.320Z"
+  "bonus": 39,
+  "nextDrawDate": "2026-12-23",
+  "lastUpdated": "2026-12-20T14:59:26.055Z"
 }
