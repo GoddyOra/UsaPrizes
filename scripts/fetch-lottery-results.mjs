@@ -192,7 +192,8 @@ async function updateJackpotGame(game) {
     console.error('Unexpected row shape from Socrata — raw row:', JSON.stringify(row, null, 2));
     throw new Error(`Expected a "draw_date" field, got keys: ${Object.keys(row).join(', ')}`);
   }
-  const drawDateISO = new Date(drawDate).toISOString().slice(0, 10);
+  // Already a calendar date; going through Date would shift it outside UTC.
+  const drawDateISO = String(drawDate).slice(0, 10);
 
   if (current.drawDate === drawDateISO) {
     console.log(`${game.displayName}: no new draw since ${current.drawDate}, skipping.`);
@@ -235,7 +236,8 @@ async function updateTwiceDailyGame(game) {
     console.error('Unexpected row shape from Socrata — raw row:', JSON.stringify(row, null, 2));
     throw new Error(`Expected a "draw_date" field, got keys: ${Object.keys(row).join(', ')}`);
   }
-  const drawDateISO = new Date(drawDate).toISOString().slice(0, 10);
+  // Already a calendar date; going through Date would shift it outside UTC.
+  const drawDateISO = String(drawDate).slice(0, 10);
 
   if (current.drawDate === drawDateISO) {
     console.log(`${game.displayName}: no new draw date since ${current.drawDate}, skipping.`);
