@@ -32,6 +32,7 @@
 
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { nextDrawDateISO } from './next-draw-date.mjs';
 
 const GAMES = [
   {
@@ -114,17 +115,6 @@ const GAMES = [
     eveningField: 'evening_win_4',
   },
 ];
-
-function nextDrawDateISO(drawDaysOfWeek, fromDate = new Date()) {
-  const d = new Date(Date.UTC(fromDate.getUTCFullYear(), fromDate.getUTCMonth(), fromDate.getUTCDate()));
-  for (let i = 1; i <= 7; i++) {
-    d.setUTCDate(d.getUTCDate() + 1);
-    if (drawDaysOfWeek.includes(d.getUTCDay())) {
-      return d.toISOString().slice(0, 10);
-    }
-  }
-  return null;
-}
 
 async function fetchRows(resourceId, params) {
   const url = `https://data.ny.gov/resource/${resourceId}.json?${params}`;
@@ -219,7 +209,7 @@ async function updateJackpotGame(game) {
       ? { specialBall: special, specialBallName: game.specialBallName, jackpot: null }
       : { bonus: special ?? null }),
     ...(game.fixedTopPrize ? { fixedTopPrize: game.fixedTopPrize } : {}),
-    nextDrawDate: nextDrawDateISO(game.drawDaysOfWeek),
+    nextDrawDate: nextDrawDateISO(game.drawDaysOfWeek, drawDateISO),
     lastUpdated: new Date().toISOString(),
   };
 
